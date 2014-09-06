@@ -1,1 +1,0 @@
-![](images/k-logo-64.png)
