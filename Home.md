@@ -4,4 +4,5 @@ kalendas - wiki
 Table of contents
 -----------------
 
-* Screenshots
+* [[README en castellano|kalendas-en-castellano]]
+* [[Screenshots|images]]
