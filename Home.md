@@ -4,6 +4,6 @@ kalendas - wiki
 Table of contents
 -----------------
 
-* [[Kalendas on Homebrew|kalendas-brew]]
+* [[Installation with Homebrew|kalendas-on-homebrew]]
 * [[README en castellano|kalendas-en-castellano]]
 * [[Screenshots|images]]
