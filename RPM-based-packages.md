@@ -1,7 +1,5 @@
-Kalendas repository for Fedora and CentOS
-=========================================
-
-This website contains the repository of **kalendas**  for distros Linux based in RPM: *fedora* and *centos*.
+Installation for Fedora and CentOS
+==================================
 
 Fedora
 ------
