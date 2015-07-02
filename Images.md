@@ -23,3 +23,7 @@ On gnome terminal (Ubuntu).
 [[images/06_term.png]]
 
 On gnome terminal (Debian).
+
+[[images/term_movie.gif]]
+
+Gif animated on terminal.
