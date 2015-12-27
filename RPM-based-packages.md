@@ -3,7 +3,7 @@ Installation for Fedora and CentOS
 
 Fedora
 ------
-**kalendas** packages are available in versions 19, 20, 21 and 22. First install the repository for to setup yum,
+**kalendas** packages are available in versions 21, 22 and 23. First install the repository for to setup yum,
 from the terminal run
 
     $ sudo yum install http://mikemolina.github.com/kalendas-rpm/kalendas-fedora-release-1.0-1.noarch.rpm
