@@ -3,13 +3,13 @@ Installation for Fedora and CentOS
 
 Fedora
 ------
-**kalendas** packages are available in versions 21, 22 and 23. First install the repository for to setup yum,
-from the terminal run
+**kalendas** packages are available in versions 22 and 23. First install the repository for to setup dnf
+(before yum), from the terminal run
 
-    $ sudo yum install http://mikemolina.github.com/kalendas-rpm/kalendas-fedora-release-1.0-1.noarch.rpm
+    $ sudo dnf install http://mikemolina.github.com/kalendas-rpm/kalendas-fedora-release-1.0-1.noarch.rpm
 you will now be able to install the RPM package 
 
-    $ sudo yum install kalendas
+    $ sudo dnf install kalendas
 
 CentOS
 ------
@@ -22,10 +22,10 @@ install the RPM package by running
 
 Building from the SRPM
 ----------------------
-Need to install basic development tools
+Need to install basic development tools. For example, in Fedora
 
-    $ sudo yum install @development-tools
-    $ sudo yum install fedora-packager yum-utils
+    $ sudo dnf install @development-tools
+    $ sudo dnf install fedora-packager yum-utils
 
 create the directory tree construction
 
