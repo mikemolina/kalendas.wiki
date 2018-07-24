@@ -3,7 +3,7 @@ Installation for Fedora and CentOS
 
 Fedora
 ------
-**kalendas** packages are available in versions 22 and 23. First install the repository for to setup dnf
+**kalendas** packages are available for current distributions. First install the repository for to setup dnf
 (before yum), from the terminal run
 
     $ sudo dnf install http://mikemolina.github.com/kalendas-rpm/kalendas-fedora-release-1.0-1.noarch.rpm
